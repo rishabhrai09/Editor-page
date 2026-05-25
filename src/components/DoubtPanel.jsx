@@ -18,7 +18,7 @@ export default function DoubtPanel({
           value={question}
           onChange={(event) => onQuestionChange(event.target.value)}
           placeholder="Example: What does this function return? Why is my output undefined?"
-          rows={8}
+          rows={4}
         />
 
         <button

@@ -17,16 +17,36 @@ npm run dev
 
 Open `http://localhost:5173`.
 
-## Optional: AI answers
+## AI answers (OpenRouter)
 
-Create a `.env` file:
+Copy `.env.example` to `.env` and add your [OpenRouter](https://openrouter.ai/keys) API key:
 
 ```
-OPENAI_API_KEY=your-key-here
-OPENAI_MODEL=gpt-4o-mini
+OPENROUTER_API_KEY=sk-or-v1-your-key-here
+AI_MODEL=openai/gpt-4o-mini
 ```
 
-Restart `npm run dev`.
+Restart `npm run dev`, then use **Ask** on the right panel.
+
+## Deploy online (Vercel — free)
+
+1. Push code to GitHub: [Editor-page](https://github.com/rishabhrai09/Editor-page)
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import `rishabhrai09/Editor-page`
+3. Add environment variable:
+   - `OPENROUTER_API_KEY` = your OpenRouter key
+   - `AI_MODEL` = `openai/gpt-4o-mini` (optional)
+4. Click **Deploy**
+
+Your site will be live at a URL like `https://editor-page.vercel.app`.
+
+Or deploy from terminal:
+
+```bash
+npx vercel
+npx vercel --prod
+```
+
+Set `OPENROUTER_API_KEY` in the Vercel project **Settings → Environment Variables**.
 
 ## Scripts
 
